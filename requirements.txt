@@ -1,0 +1,10 @@
+# 核心依赖（演示版最小集合）
+langgraph>=0.0.50
+pydantic>=2.0
+
+# Streamlit 可视化界面（推荐，体验完整交互）
+streamlit>=1.28.0
+
+# API 服务（可选，跑 api.py 才需要）
+fastapi
+uvicorn[standard]
